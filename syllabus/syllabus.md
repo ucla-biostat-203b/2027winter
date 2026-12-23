@@ -34,6 +34,10 @@ Join the required Slack channel for your section to ask questions and discuss co
 - **Lec 1** — Jonathan Hori <jonhori@ucla.edu>. Office hours TBD.
 - **Lec 82 (MDSH)** — Bowen Zhang <bowenzhangstats@ucla.edu>. Office hours in CHS 21-254 (time TBD).
 
+## Tutor
+
+Daniel Gilchrist is the tutor for **Lec 82 (MDSH)**. He does not hold regular office hours.
+
 ## Course Description
 
 Computing skills and software tools for handling potentially big medical and public health data.
