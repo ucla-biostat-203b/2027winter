@@ -48,8 +48,6 @@ The prerequisite for this course is *Biostat 203A: Introduction to Data Manageme
 
 [Public course website](https://ucla-biostat-203b.github.io/2027winter)
 
-Check Bruin Learn for announcements. Choose [Lec 1](https://bruinlearn.ucla.edu/courses/242261) or [Lec 82](https://bruinlearn.ucla.edu/courses/242268).
-
 ## Course Materials
 
 There are no required textbooks. Some useful resources will be distributed during class.
