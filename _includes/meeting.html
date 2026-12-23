@@ -1,0 +1,13 @@
+{%- assign agenda_url = nil -%}
+{%- for agenda in site.categories[page.section] -%}
+  {%- assign meeting_day = agenda.date | date: "%-m/%-d" -%}
+  {%- if meeting_day == include.day -%}
+    {%- assign agenda_url = agenda.url -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if agenda_url -%}
+  <a href="{{ site.url }}{{ agenda_url }}">{{ include.day }}</a>
+{%- else -%}
+  {{ include.day }}
+{%- endif -%}

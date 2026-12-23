@@ -1,0 +1,6 @@
+*.json
+
+# Local cohort exports and app data
+*.rds
+mimic_icu_cohort*
+mimiciv_shiny/data

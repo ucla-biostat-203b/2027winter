@@ -1,0 +1,13 @@
+*.yml
+*.yaml
+README.md
+
+.env
+.env.*
+*.env
+*.json
+*.pem
+*.key
+.ssh/
+credentials/
+secrets/

@@ -1,0 +1,30 @@
+---
+layout: course
+title: Biostat 203B
+---
+
+<h2>Winter 2027 announcements</h2>
+<p>Check Bruin Learn for course announcements. Choose <a href="https://bruinlearn.ucla.edu/courses/242261">Lec 1</a> or <a href="https://bruinlearn.ucla.edu/courses/242268">Lec 82</a>.</p>
+
+<p>Join your section’s Slack channel (<a href="https://ucla.enterprise.slack.com/archives/C0CV167RQKF">Lec 1</a> or <a href="https://ucla.enterprise.slack.com/archives/C0CV08W4ARH">Lec 82</a>).</p>
+
+{% for section in (1..2) %}
+  {% if section == 1 %}
+    {% assign label = "Lec 1" %}
+    {% assign posts = site.categories.biostat203bwinter2027lec1 %}
+  {% else %}
+    {% assign label = "Lec 82 (MDSH)" %}
+    {% assign posts = site.categories.biostat203bwinter2027lec82 %}
+  {% endif %}
+  <h3>{{ label }}</h3>
+  <ul>
+    {% for post in posts %}
+    <li class="post">
+      <span class="date">{{ post.date | date_to_string }}</span>
+      <a href="{{ site.url }}{{ post.url }}">{{ post.title }}</a>
+    </li>
+    {% else %}
+    <li>Lecture notes will appear here when posted.</li>
+    {% endfor %}
+  </ul>
+{% endfor %}

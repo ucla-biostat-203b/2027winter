@@ -1,0 +1,9 @@
+labevents*
+chartevents*
+*.rds
+
+# Patient trajectories and screenshots of MIMIC tables are local only.
+*_adt.png
+*_icu.png
+*_tble.png
+mimic_icu_cohort*

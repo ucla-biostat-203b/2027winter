@@ -1,0 +1,189 @@
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.RDataTmp
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+
+# produced vignettes
+vignettes/*.html
+vignettes/*.pdf
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# knitr and R markdown default cache directories
+*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+# R Environment Variables
+.Renviron
+
+# pkgdown site
+docs/
+
+# translation temp files
+po/*~
+
+# RStudio Connect folder
+rsconnect/
+
+.DS_Store
+
+scripts/
+hw?sol*.*
+hwsol*.*
+
+.ipynb_checkpoints/
+
+# Teaching data and local research files, including compressed exports
+data/
+datasets/
+raw-data/
+private/
+mimic
+mimic-*/
+mimiciv*/
+mimic_iv*/
+MIMIC*/
+*.csv.*
+*.tsv.*
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.CSV
+*.TSV
+*.XLS
+*.XLSX
+*.ods
+*.rds
+*.RDS
+*.rda
+*.Rda
+*.RDA
+*.rdata
+*.parquet
+*.arrow
+*.feather
+*.dta
+*.sav
+*.sas7bdat
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.db
+*.db-*
+*.sqlite*
+*.duckdb*
+*.sql
+*.dump
+*.json
+*.JSON
+*.jsonl
+*.ndjson
+*.gz
+*.bz2
+*.xz
+*.zst
+*.tar
+*.zip
+*.7z
+
+# Environment settings, credentials and machine-specific overrides
+.env
+.env.*
+*.env
+.Renviron.*
+.Rprofile
+.netrc
+.git-credentials
+.gitconfig
+.ssh/
+.aws/
+.npmrc
+.config/gcloud/
+secrets/
+credentials/
+secrets.*
+credentials.*
+credential.*
+.secret*
+.credentials*
+*.secret
+token.txt
+*_token.txt
+*_secret.txt
+*_credentials.*
+*api_key*.txt
+*.pem
+*.key
+*.p8
+*.jks
+*.p12
+*.pfx
+*.ppk
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+*.token
+*.kdbx
+*service-account*.yaml
+*service-account*.yml
+compose.override.y*ml
+docker-compose.override.y*ml
+
+# Generated files can contain execution output, paths or browser session data
+.quarto/
+*.quarto_ipynb
+*.ipynb
+*_files/
+_freeze/
+_site/
+.jekyll-cache/
+__pycache__/
+.venv/
+*.log
+*.Rout
+*.Rprof
+*.mhtml
+*.mht
+*.har
+*.eml
+*.bak
+*.swp
+*~
+
+# Private course administration and submissions
+*Student Directory*
+*Student Roster*
+roster.*
+grades.*
+gradebook.*
+submissions/
+solutions/

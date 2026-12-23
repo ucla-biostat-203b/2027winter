@@ -1,0 +1,134 @@
+---
+title: "Lab 3: Docker"
+subtitle: "Biostat 203B, Winter 2027"
+author: "Dr. Hua Zhou @ UCLA"
+date: today
+format:
+  html:
+    theme: cosmo
+    embed-resources: true
+    number-sections: true
+    toc: true
+    toc-depth: 4
+    toc-location: left
+    code-fold: false
+    link-external-icon: true
+    link-external-newwindow: true
+comments:
+  hypothesis: true    
+knitr:
+  opts_chunk: 
+    echo: true
+    fig.align: 'center'
+---
+
+A customized Docker container provides a self-contained Linux Ubuntu environment for reproducing materials in this course. This tutorial shows how to install Docker Desktop on your computer, run the Docker container, build your own Docker image, and push the image to Docker Hub.
+
+This tutorial assumes that you have already installed R, RStudio, and Git on your computer. If not, please refer to the [Lab 1](https://ucla-biostat-203b.github.io/2027winter/labs/lab01/lab01.html).
+
+## Install Docker Desktop
+
+Download and install the Docker Desktop <https://www.docker.com/products/docker-desktop/>.  
+
+## Run a Docker container 
+
+- Open Terminal (Mac Terminal, Windows WSL, or Windows Git Bash) at the `/Docker` folder of the course material.
+
+- Create `.env` in the Docker folder and set `RSTUDIO_PASSWORD` to a password of your choice. The course folder is mounted automatically. For optional homework and MIMIC mounts, follow `Docker/README.md` and keep local paths in the ignored override file. Run the following command
+```{bash}
+#| eval: false
+docker compose up
+```
+to run the Docker container. Once the Winter 2027 image is published, Docker may take up to 10 minutes to pull the [image](https://hub.docker.com/r/huazhou/ucla-biostat-203b-2027w), depending on your internet connection. Until then, build the image locally as described below, using the tag `huazhou/ucla-biostat-203b-2027w` from the Compose file. 
+
+- Open `localhost:8787` and sign in as `rstudio` with the password you set in `.env`.
+
+## Build your own Docker image
+
+- Modify the `Dockerfile.amd64` (Intel or AMD CPU) or `Dockerfile.arm64` (ARM CPU e.g. Apple M1/M2/M3 CPU) according to your computer architecture. 
+
+- Open Terminal (Mac Terminal, Windows WSL, or Windows Git Bash) at the `/Docker` folder of course material. Type
+```{bash}
+#| eval: false
+docker build -f Dockerfile.amd64 . -t [DOCKERHUB_USERNAME]/ucla-biostat-203b-2027w
+```
+to build the new Docker image. 
+
+## Push the Docker image to Docker Hub
+
+- Create a Docker Hub account at <https://hub.docker.com/>.
+
+- Type
+```{bash}
+#| eval: false
+docker push [DOCKERHUB_USERNAME]/ucla-biostat-203b-2027w
+```
+to push the new Docker image to Docker Hub.
+
+## Run Docker container on Hoffman2 (TODO)
+
+Follow the instructions [here](https://www.hoffman2.idre.ucla.edu/Using-H2/Software/Software.html#apptainer-workflow) to run the Docker container on Hoffman2.
+
+To pull the image:
+```{bash}
+#| eval: false
+apptainer pull docker://huazhou/ucla-biostat-203b-2027w
+```
+Run the container:
+```{bash}
+#| eval: false
+apptainer shell ucla-biostat-203b-2027w_latest.sif
+```
+Not worked out yet.
+
+## Run Docker container on cloud (TODO)
+
+In this tutorial, we show how to push the [rocker/rstudio](https://hub.docker.com/r/rocker/rstudio/tags) Docker image to GCR (Google Cloud Registry) and run the Docker container on GCP (Google Cloud Platform).
+
+### Initial set up to push Docker image to GCR (Google Cloud Registry)
+
+- Install [`Google Cloud CLI`](https://cloud.google.com/sdk/docs/install-sdk) on local machine (laptop or desktop).
+
+- Initialize the gcloud CLI:
+```{bash}
+#| eval: false
+gcloud init
+```
+
+- GCP authentication:
+```{bash}
+#| eval: false
+gcloud auth configure-docker -q
+```
+
+- Download the Docker image `rocker/rstudio`:
+```{bash}
+#| eval: false
+docker pull --platform linux/amd64 rocker/rstudio
+```
+Why do we pull the `linux/amd64` image?
+
+- List existing Docker images and tag for gcr:
+```{bash}
+#| eval: false
+docker image list
+docker tag rocker/rstudio gcr.io/YOUR_PROJECT_ID/rstudio
+```
+
+- Push the image to gcr:
+```{bash}
+#| eval: false
+docker push gcr.io/YOUR_PROJECT_ID/rstudio
+```
+
+### Run Docker container on GCP
+
+- Create a GCE (Google Compute Engine) instance
+
+- Keep port `8787` private and access RStudio through an SSH tunnel.
+
+- Paste the GCR image name `gcr.io/YOUR_PROJECT_ID/rstudio` to the `Container image` field of the GCE instance.
+
+- Set `PASSWORD` privately on the instance and leave authentication enabled.
+
+- Add volume and disks to the GCE instance. I haven't got the permissions right yet. The `/mnt/mimic` and `/home/studio/203b-lecture` appear to be owned by `root` and not writable by `rstudio`. (TODO)
