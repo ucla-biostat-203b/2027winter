@@ -31,11 +31,11 @@ Join the required Slack channel for your section to ask questions and discuss co
 
 ## TA team
 
-- **Lec 1**
-    — Jonathan Hori <jonhori@ucla.edu>. Office hours in CHS 21-253 (time TBD).
-    
-- **Lec 82 (MDSH)**
-    — TA: Bowen Zhang <bowenzhangstats@ucla.edu>. Office hours in CHS 21-254 (time TBD).  
+- Lec 1
+    - TA: Jonathan Hori <jonhori@ucla.edu>. Office hours in CHS 21-253 (time TBD).
+
+- Lec 82 (MDSH)
+    - TA: Bowen Zhang <bowenzhangstats@ucla.edu>. Office hours in CHS 21-254 (time TBD).
     - Tutor: Daniel Gilchrist <daniel.p.gilchrist@gmail.com>. 
 
 ## Course Description
