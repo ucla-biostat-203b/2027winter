@@ -31,9 +31,10 @@ Join the required Slack channel for your section to ask questions and discuss co
 
 ## TA team
 
-- **Lec 1**  
+- **Lec 1**
     — Jonathan Hori <jonhori@ucla.edu>. Office hours in CHS 21-253 (time TBD).
-- **Lec 82 (MDSH)** 
+    
+- **Lec 82 (MDSH)**
     — TA: Bowen Zhang <bowenzhangstats@ucla.edu>. Office hours in CHS 21-254 (time TBD).  
     - Tutor: Daniel Gilchrist <daniel.p.gilchrist@gmail.com>. 
 
@@ -41,7 +42,7 @@ Join the required Slack channel for your section to ask questions and discuss co
 
 Computing skills and software tools for handling potentially big medical and public health data.
 
-See the schedule ([lec 1](../schedule/schedule-lec1.html), [lec 82](../schedule/schedule-lec82.html)) page for a tentative list of topics.
+See the schedule ([Lec 1](../schedule/schedule-lec1.html), [Lec 82](../schedule/schedule-lec82.html)) page for a tentative list of topics.
 
 ## Prerequisites
 
