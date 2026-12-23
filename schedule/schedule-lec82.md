@@ -8,7 +8,7 @@ section: biostat203bwinter2027lec82
 
 Thursday classes meet on [Zoom](https://ucla.zoom.us/j/92604973948). Weekend classes meet in person, as listed in the [MDSH schedule](https://mdsh.ucla.edu/docs/MDSH_CourseSchedule_2026_2027_YEAR%201.pdf). All times are Pacific.
 
-Check [Bruin Learn](https://bruinlearn.ucla.edu/courses/242268) for announcements and join the required [Lec 82 Slack channel](https://ucla.enterprise.slack.com/archives/C0CV08W4ARH).
+Check [Bruin Learn](https://bruinlearn.ucla.edu/courses/242268) for email announcements and join the required [Lec 82 Slack channel](https://ucla.enterprise.slack.com/archives/C0CV08W4ARH).
 
 Topics are tentative.
 

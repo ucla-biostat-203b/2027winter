@@ -8,7 +8,7 @@ section: biostat203bwinter2027lec1
 
 Lecture and lab meet on Tuesdays in CHS 41-268. All times are Pacific.
 
-Check [Bruin Learn](https://bruinlearn.ucla.edu/courses/242261) for announcements and join the required [Lec 1 Slack channel](https://ucla.enterprise.slack.com/archives/C0CV167RQKF).
+Check [Bruin Learn](https://bruinlearn.ucla.edu/courses/242261) for email announcements and join the required [Lec 1 Slack channel](https://ucla.enterprise.slack.com/archives/C0CV167RQKF).
 
 Topics are tentative.
 
