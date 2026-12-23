@@ -57,7 +57,7 @@ There are no required textbooks. Some useful resources will be distributed durin
 
 ## Attendance
 
-Class attendance to all lectures and labs is **mandatory**.
+Class attendance to all lectures and labs is **mandatory**. There is a roll call in each lecture.
 
 ## Homework
 
